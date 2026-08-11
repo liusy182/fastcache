@@ -1,4 +1,4 @@
-module github.com/VictoriaMetrics/fastcache
+module github.com/liusy182/fastcache
 
 go 1.24.0
 
